@@ -1,0 +1,23 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: springCloudConfigServer
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/mugdhasn/JavaAssignment
+#  profiles:
+#    active: native  # or git (use 'native' if loading from local files)
+#
+#logging:
+#  level:
+#    root: INFO
+#    org.springframework.cloud.config.server: DEBUG  # More detailed logs for config server
+#    org.springframework.boot.autoconfigure: DEBUG
+
+
+
+debug: true  # Enable debug mode for full error messages
